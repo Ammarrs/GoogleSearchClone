@@ -1,0 +1,27 @@
+* {
+  padding: 0;
+  margin: 0;
+  font-family: "Google Sans", sans-serif;
+  font-weight: 400;
+  font-variation-settings:
+    "GRAD" 28;
+  font-style: normal;
+  font-optical-sizing: auto;
+}
+
+:root {
+  --primary: #4f3625;
+  --secondary: #ffb787;
+}
+
+.border {
+  border: 2px solid red;
+}
+
+.flex {
+  display: flex;
+}
+
+body {
+  background-color: var(--primary);
+}

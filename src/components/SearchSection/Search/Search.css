@@ -1,0 +1,91 @@
+.search {
+  width: 800px;
+  height: 50px;
+  display: flex;
+  direction: rtl;
+  background-color: #fff;
+  border-radius: 50px;
+}
+
+.icon-search2 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 7%;
+}
+
+.search input {
+  margin: 0;
+  width: 80%;
+  height: 100%;
+  /* border-radius: 50px; */
+  border: 0;
+  direction: rtl;
+  font-size: medium;
+  line-height: 28px;
+  z-index: 1;
+}
+
+.search input:focus {
+  border: 0;
+  outline: none;
+}
+
+.search .icons {
+  width: 30%;
+  display: flex;
+  align-items: center;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.search .icons div {
+  margin: 10px;
+  color: rgb(69, 69, 69);
+}
+
+.search .icons div.ai {
+  margin: 10px;
+  display: flex;
+  font-size: 18px;
+  color: rgb(69, 69, 69);
+  border-radius: 30px;
+
+  position: relative;
+  /* padding: 12px 24px; */
+  /* background: white; */
+  /* border-radius: 12px; */
+  border: none;
+  cursor: pointer;
+}
+
+.ai::before {
+  content: "";
+  position: absolute;
+  inset: -3px;
+  border-radius: 30px;
+  background: linear-gradient(
+    90deg,
+    red,
+    orange,
+    yellow,
+    green,
+    blue,
+    indigo,
+    violet,
+    red
+  );
+  background-size: 300% 300%;
+  opacity: 0;
+  z-index: -1;
+}
+
+.ai:hover::before {
+  opacity: 1;
+  animation: rainbowMove 2s linear infinite;
+}
+
+@keyframes moveBorder {
+  0% { background-position: 0% 50%; }
+  100% { background-position: 100% 50%; }
+}
